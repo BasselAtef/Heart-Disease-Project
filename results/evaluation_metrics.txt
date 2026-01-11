@@ -1,0 +1,7 @@
+Best Performing Model: Random Forest
+Accuracy     0.864130
+Precision    0.840708
+Recall       0.931373
+F1-Score     0.883721
+AUC          0.925155
+Name: Random Forest, dtype: float64
